@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.netology.service.CartServiceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-07-30T19:40:20" hostname="DESKTOP-Q5G5R9C" time="0.013">
+  <properties/>
+  <testcase name="changeCount()" classname="ru.netology.service.CartServiceTest" time="0.013"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
